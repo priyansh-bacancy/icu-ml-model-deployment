@@ -8,8 +8,6 @@ __pycache__/
 venv/
 
 # Secrets and local configuration
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -50,3 +48,5 @@ tmp/
 Thumbs.db
 *.log
 
+config.bat
+node_modules
