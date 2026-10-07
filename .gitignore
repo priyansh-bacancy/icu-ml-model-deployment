@@ -8,8 +8,6 @@ __pycache__/
 venv/
 
 # Secrets and local configuration
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -49,4 +47,20 @@ tmp/
 .DS_Store
 Thumbs.db
 *.log
+*.faiss
+*.npy
+*.npz
+*.webm
+*.gif
+*.bmp
+*.csv
+vector_db/
+faiss_db/
+checkpoint-backup/
+recovery-staging/
+private-overlay/
+*.local.yaml
+*.local.json
 
+config.bat
+node_modules
